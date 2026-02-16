@@ -1,0 +1,17 @@
+:root {
+  --body-background-image: url("/assets/images/body-background.jpg");
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: var(--body-background-image);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}/*# sourceMappingURL=main.css.map */
